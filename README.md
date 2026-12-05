@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1021-remove-outermost-parentheses](https://github.com/JitheshKonda/LeetCode-Problems/tree/master/1021-remove-outermost-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/JitheshKonda/LeetCode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/JitheshKonda/LeetCode-Problems/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/JitheshKonda/LeetCode-Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/JitheshKonda/LeetCode-Problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/JitheshKonda/LeetCode-Problems/tree/master/0020-valid-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/JitheshKonda/LeetCode-Problems/tree/master/1021-remove-outermost-parentheses) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/JitheshKonda/LeetCode-Problems/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/JitheshKonda/LeetCode-Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -177,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/JitheshKonda/LeetCode-Problems/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/JitheshKonda/LeetCode-Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Graph Theory
 |  |
 | ------- |
