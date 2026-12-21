@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1021-remove-outermost-parentheses](https://github.com/JitheshKonda/LeetCode-Problems/tree/master/1021-remove-outermost-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/JitheshKonda/LeetCode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/JitheshKonda/LeetCode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/JitheshKonda/LeetCode-Problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/JitheshKonda/LeetCode-Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/JitheshKonda/LeetCode-Problems/tree/master/2301-match-substring-after-replacement) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/JitheshKonda/LeetCode-Problems/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/JitheshKonda/LeetCode-Problems/tree/master/0005-longest-palindromic-substring) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/JitheshKonda/LeetCode-Problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/JitheshKonda/LeetCode-Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/JitheshKonda/LeetCode-Problems/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/JitheshKonda/LeetCode-Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
